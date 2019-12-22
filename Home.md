@@ -6,10 +6,10 @@ Here you will find all the information regarding the PwingRaces plugin. Here you
 
 Below, you can view all the currently existing pages on this wiki:
 
-# Downloads
+## Downloads
 [![Spigot Download](https://static.spigotmc.org/img/spigot.png)](https://www.spigotmc.org/resources/67808/)
 
-# Getting Started
+## Getting Started
 - Setting Up PwingRaces
 - Frequently Asked Questions
 - Creating a New Race
@@ -18,21 +18,21 @@ Below, you can view all the currently existing pages on this wiki:
 - Configuring Race Permissions
 - Configuring Race Items
 
-# Taking That Next Step
+## Taking That Next Step
 - Configuring Race Triggers
 - Configuring Race Abilities (See: Ability List)
 - Utilizing Race Ability Modules
 
-# Becoming a Genius
+## Becoming a Genius
 - Configuring Race Skilltrees
 - Configuring Race Skilltree Unlockables
 - Configuring Race Level Unlockables 
 - Hooking into PwingRaces Externally (Covers creating your own ability modules too)
 
-# Codex Docs
+## Codex Docs
 - PlaceholderAPI Placeholders
 - Item Syntax
 - Messages File
 
-## Need more help or interested in purchasing the plugin? Join us on Discord!
+### Need more help or interested in purchasing the plugin? Join us on Discord!
 [![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971?url=https%3A%2F%2Fvignette.wikia.nocookie.net%2Fpwing-races%2Fimages%2Fa%2Faa%2F521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png%2Frevision%2Flatest%2Fscale-to-width-down%2F544%3Fcb%3D20190512033316)](https://discord.gg/jn2GAjz)
