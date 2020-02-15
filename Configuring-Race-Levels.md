@@ -93,11 +93,11 @@ race:
 ```
 And just like that, you have levels set up for your race. Now this is only the first part. As of now, they have no usage. Refer to the pages below to give them a use.
 
-Obtaining Race Experience:
+### Obtaining Race Experience:
 - [Race Triggers](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Triggers)
 - [Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities)
 
-Features Incorporated With Levels:
+### Features Incorporated With Levels:
 - [Race Attributes](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Attributes)
 - [Race Permissions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Permissions)
 - [Race Triggers](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Triggers)
