@@ -1,10 +1,10 @@
 # Setting Up PwingRaces
 
-**The installation for PwingRaces is as easy, however it is HIGHLY recommended that you read the Frequently Asked Questions before installing the plugin before purchasing the plugin if you haven't already.**
+**The installation for PwingRaces is as easy, however it is HIGHLY recommended that you read the Frequently Asked Questions before purchasing the plugin if you haven't already.**
 
 ## Prerequisites 
-- Must have Spigot 1.9+ in order to load the plugin. Versions below are NOT supported.
-- Must be a buyer of the plugin. If you received the jar from any third party site or cannot prove you are a buyer of the plugin, you will not get any support and will be reported. 
+- Must have Spigot 1.12+ in order to load the plugin. Versions below are NOT supported.
+- Must be a buyer of the plugin. If you received the jar from any third party site or cannot prove you are a buyer of the plugin, you will not get any support and will be reported to Spigot. 
 - Must have a basic understanding of YML as the majority of customizing this plugin involves it in some way.
 
 ## Installation 
