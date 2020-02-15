@@ -1,22 +1,22 @@
 ## Getting Started
 - Setting Up PwingRaces
 - Frequently Asked Questions
-- Creating a New Race
-- Configuring Race Levels
-- Configuring Race Attributes
-- Configuring Race Permissions
-- Configuring Race Items
+- Creating a Race
+- Race Levels
+- Race Attributes
+- Race Permissions
+- Race Items
 
 ## Taking That Next Step
-- Configuring Race Triggers
-- Configuring Race Abilities (See: Ability List)
-- Utilizing Race Ability Modules
+- Race Triggers
+- Race Abilities (See: Ability List)
+- Race Ability Modules
 
 ## Becoming a Genius
-- Configuring Race Skilltrees
-- Configuring Race Skilltree Unlockables
-- Configuring Race Level Unlockables 
-- Hooking into PwingRaces Externally (Covers creating your own ability modules too)
+- Race Skilltrees
+- Race Skilltree Unlockables
+- Race Level Unlockables 
+- Hooking into PwingRaces Externally
 
 ## Codex Docs
 - PlaceholderAPI Placeholders
