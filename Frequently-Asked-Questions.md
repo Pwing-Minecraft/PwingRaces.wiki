@@ -6,7 +6,7 @@ A: PwingRaces is a premium plugin and costs ACTUAL money. If you are interested 
 
 Q: Does this plugin support my 1.8 server?
 
-A: No, 1.8 support was dropped and 1.8 has been out for over 5 years, half the age of the game itself. However, Pwing Races does support 1.9+, but keep in mind due to the limitations of some of these older versions, some features in PwingRaces may not exist or be supported. 
+A: No, 1.8 support was dropped and 1.8 has been out for over 5 years, half the age of the game itself. However, Pwing Races does support 1.12+ and it is highly recommended you update your server. If you're still on 1.8, we recommend you move on from the stone age 😄 and join us in the future.
 
 Q: Do I need to install any dependencies or other plugins for PwingRaces to work?
 
