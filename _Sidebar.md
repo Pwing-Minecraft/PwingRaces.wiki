@@ -8,7 +8,7 @@
 - Race Items
 
 ## Taking That Next Step
-- Race Triggers
+- Race Triggers and Conditions
 - Race Abilities (See: Ability List)
 - Race Ability Modules
 
