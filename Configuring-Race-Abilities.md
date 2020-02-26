@@ -1,4 +1,4 @@
-# Race Triggers and Conditions
+# Configuring Race Abilities
 
 **This part of PwingRaces can be quite complicated, but the goal of this page is to help you understand the ability system a lot better and be able to customize the existing abilities to your liking.**
 
@@ -121,5 +121,5 @@ For the most part, that should cover the ability section. You may notice that th
 
 How to Utilize Abilities Even More:
 
-- [Race Skilltree Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Race-Skilltree-Unlockables)
-- [Race Level Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Race-Level-Unlockables)
+- [Race Skilltree Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltree-Unlockables)
+- [Race Level Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Level-Unlockables)
