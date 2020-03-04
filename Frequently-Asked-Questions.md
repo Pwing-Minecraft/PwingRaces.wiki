@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ### Where can I download PwingRaces?
 PwingRaces is a premium plugin and costs ACTUAL money. If you are interested in purchasing, make sure you fully read this page and the [prerequisites](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Setting-Up-PwingRaces#Prerequisites) to make sure your server is compatible or supports this plugin. You can purchase the plugin [here on SpigotMC](https://www.spigotmc.org/resources/67808/).
 
