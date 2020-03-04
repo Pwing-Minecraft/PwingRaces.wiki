@@ -1,5 +1,3 @@
-# Configuring Race Items
-
 In this section, you will learn how to define race items. This covers race items which are given when you change a race or reclaim your items. These items by default will not be cleared when you change races and can be dropped like any normal item. However, using [Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities), you are able to make it to where abilities can be ran from these items only if you have the race selected that they belong to.
 
 For this tutorial, we will be picking up from the [Configuring Race Permissions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Permissions) page just for consistency. Adding items is quite easy, you just need to define the item key and then the item modifiers below. Refer to [Item Syntax](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Item-Syntax) for how to define an item.
