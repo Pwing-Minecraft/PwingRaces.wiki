@@ -1,5 +1,3 @@
-# Configuring Race Triggers and Conditions
-
 In this next section, you will be learning how to define race triggers and conditions, as well as how to customize the passives you get upon using them. You can also set conditions, which need to pass in order for the trigger to work. One example is checking if a player is currently standing on a grass block and giving them a speed passive. You can also use trigger passives to allow players to actually "level up" their race.
 
 This is arguably one of the most powerful parts of the entire plugin, so it is recommended you 
