@@ -1,5 +1,3 @@
-# Configuring Race Permissions
-
 **In order for the tutorial below to work, you MUST have a permission plugin installed as well as [Vault](https://dev.bukkit.org/projects/vault).**
 
 In this section, you will be learning about how to configure the permissions that races can obtain by just having the race selected, or if you're interested in getting into the more complex part, permissions obtained by leveling up or purchasing skilltree elements. However this page only covers how to add or revoke permissions determined by race. If you want to learn more about the other part, refer to the pages below.
