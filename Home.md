@@ -10,18 +10,18 @@ Below, you can view all the currently existing pages on this wiki:
 [![Spigot Download](https://static.spigotmc.org/img/spigot.png)](https://www.spigotmc.org/resources/67808/)
 
 ## Getting Started
-- Setting Up PwingRaces
-- Frequently Asked Questions
-- Creating a New Race
-- Configuring Race Levels
-- Configuring Race Attributes
-- Configuring Race Permissions
-- Configuring Race Items
+- [Setting Up PwingRaces](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Setting-Up-PwingRaces)
+- [Frequently Asked Questions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Frequently-Asked-Questions)
+- [Creating a New Race](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Creating-a-New-Race)
+- [Configuring Race Levels](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Levels)
+- [Configuring Race Attributes](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Attributes)
+- [Configuring Race Permissions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Permissions)
+- [Configuring Race Items](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Items)
 
 ## Taking That Next Step
-- Configuring Race Triggers
-- Configuring Race Abilities (See: Ability List)
-- Utilizing Race Ability Modules
+- [Configuring Race Triggers and Conditions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Triggers-and-Conditions)
+- [Configuring Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities) (See: Ability List)
+- [Utilizing Race Modules](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Utilizing-Race-Modules)
 
 ## Becoming a Genius
 - Configuring Race Skilltrees
