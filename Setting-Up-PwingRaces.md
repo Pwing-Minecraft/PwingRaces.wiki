@@ -1,5 +1,3 @@
-# Setting Up PwingRaces
-
 **The installation for PwingRaces is as easy, however it is HIGHLY recommended that you read the Frequently Asked Questions before purchasing the plugin if you haven't already.**
 
 ## Prerequisites 
