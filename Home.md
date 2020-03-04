@@ -1,4 +1,4 @@
-![Pwing Races](https://proxy.spigotmc.org/fdbc32863d8560dc8d32c5fd151d5ccbd5493b16?url=https%3A%2F%2Fi.imgur.com%2FrPz6bf3.png)
+![Pwing Races](https://i.imgur.com/rPz6bf3.png)
 
 # Welcome to the Pwing Races Wiki!
 
