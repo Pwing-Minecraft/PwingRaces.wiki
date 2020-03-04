@@ -1,4 +1,3 @@
-# Utilizing Race Modules
 **If you are looking for how to use the PwingRaces API, see [this wiki page](https://github.com/Pwing-Minecraft/PwingRaces-API/wiki)**.
 
 ## Installing Race Modules
