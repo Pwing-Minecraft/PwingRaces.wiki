@@ -1,4 +1,3 @@
-# Configuring Race Levels
 **In order to set up race levels, you MUST have a race created already. Take a look [here](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Creating-a-New-Race) if you don't.**
 
 In this section, you will be learning how to set up the levels for races. This can be beneficial if you want to have a race that over time can gradually have more health or a race that unlocks a certain ability when it reaches a level.
