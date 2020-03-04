@@ -1,5 +1,3 @@
-# Configuring Race Attributes
-
 In this section, you will be learning how to configure attributes for races. These attributes can hook into the ones already existing in the game, such as armor toughness, max health, and a lot more! Take a look [here](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/attribute/Attribute.html) for a list of the Bukkit attributes you can use. There are also some more attributes you can use that hook into other plugins.
 
 | Attribute Name | Input | Description | Default Value |
