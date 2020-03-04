@@ -1,5 +1,3 @@
-# Creating a New Race
-
 Creating a new race within PwingRaces is very easy. Start off by navigating to **/plugins/PwingRaces/races** in your file manager and by default there should be two files called **human.yml** and **dwarf.yml**. With PwingRaces, you are easily able to modify any of the component within those files and even create your own.
 
 To create your own, just create a new file, and call it whatever you please; but for the sake of this tutorial, we will be using **werewolf.yml** as our example and will be creating a new werewolf race. After you've created your new race file, open it up and it should be empty.
