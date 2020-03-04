@@ -1,5 +1,3 @@
-# Configuring Race Abilities
-
 **This part of PwingRaces can be quite complicated, but the goal of this page is to help you understand the ability system a lot better and be able to customize the existing abilities to your liking.**
 
 One feature of PwingRaces is the ability to create and customize abilities. PwingRaces as-is comes with a handful of abilities you are able to customize and view at the [Ability List](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Ability-List) page. It is recommended you take a look at this page before heading there. However if you are already familiar with plugins that use a similar system (e.g. MagicSpells or EffectLib), this section should be fairly easy for you to understand.
