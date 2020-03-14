@@ -9,7 +9,7 @@
 
 ## Taking That Next Step
 - [Race Triggers and Conditions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Triggers-and-Conditions)
-- [Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities) (See: [Ability List](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Ability-List))
+- [Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities) 
 - [Race Modules](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Utilizing-Race-Modules)
 
 ## Becoming a Genius
