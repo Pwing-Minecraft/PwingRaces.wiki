@@ -19,7 +19,6 @@ To start this off, navigate to the **PwingRaces** folder and inside that there s
 Here is an example of a swordsmanship skilltree without the elements defined yet: 
 
 **swordsmanship.yml**
-
 ```yml
 name: Swordsmanship
 icon:
@@ -140,23 +139,25 @@ race:
 ```
 Now that you have this, just reload the plugin and open the race menu. If you're using these exact configurations, you should have a menu that looks like this:
 
-**Swordsmanship TODO**
+![Swordsmanship Icon](https://i.imgur.com/XahoH7p.png)
 
 If you are to click on the Swordsmanship icon, you'll be brought to the skilltree menu you're working on right now.
 
 The next part of this tutorial covers putting in the elements in the skilltree. Below is a list of what all can be defined for the element.
 
-Option Name	Input	Description	Default
-slot	int	The slot to insert the element to in the tree.	-1
-parent	string	String version of parents. Only supports a single parameter.	race name
-parents	string list	The elements that must be purchased prior to allowing the player to buy this one. Set to the name of the race to make it always purchasable.	race name
-required-parent-amount	int	The amount of parents above that need to be purchase before the current skilltree element is unlocked.	1
-title	string	The title of the element.	none
-description	string list	The description of the element.	none
-point-cost	int	How many skillpoints the element costs.	none
-icon (optional)	item	The icon that shows when you have the element unlocked.	orange glass pane
-icon-purchased (optional)	item	The icon that shows when you have purchased the element.	green glass pane
-icon-locked (optional)	item	The icon that shows when the element is locked.	red glass pane
+| Option Name | Input | Description | Default |
+| - | - | - | - |
+| slot | int | The slot to insert the element to in the tree. | -1 |
+| parent | string | String version of parents. Only supports a single parameter. | race name |
+| parents | string list | The elements that must be purchased prior to allowing the player to buy this one. Set to the name of the race to make it always purchasable. | race name |
+| required-parent-amount | int | The amount of parents above that need to be purchase before the current skilltree element is unlocked. | 1 |
+| title | string | The title of the element. | none |
+| description | string list | The description of the element. | none |
+| point-cost | int | How many skillpoints the element costs. | none |
+| icon (optional) | item | The icon that shows when you have the element unlocked. | orange glass pane |
+| icon-purchased (optional) | item | The icon that shows when you have purchased the element. | green glass pane |
+| icon-locked (optional) | item | The icon that shows when the element is locked. | red glass pane |
+
 Here is an example of a few elements using these options:
 
 ```yml
@@ -224,6 +225,6 @@ elements:
 
 With this configuration, you should get a menu that looks somewhat like this:
 
-**Swordsmantree TODO**
+![Swordsmanship Skilltree Info](https://i.imgur.com/5ATfBce.png)
 
 And for the most part, that should cover everything for the skilltrees. If you want to give these skilltrees a purpose, take a look at Configuring Race Skilltree Unlockables . Here you can learn how to make these skilltree elements give you certain permissions, access to abilities, triggers, and more!
