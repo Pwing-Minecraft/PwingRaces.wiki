@@ -24,15 +24,15 @@ Below, you can view all the currently existing pages on this wiki:
 - [Utilizing Race Modules](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Utilizing-Race-Modules)
 
 ## Becoming a Genius
-- Configuring Race Skilltrees
-- Configuring Race Skilltree Unlockables
-- Configuring Race Level Unlockables 
-- Hooking into PwingRaces Externally (Covers creating your own ability modules too)
+- [Configuring Race Skilltrees](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltrees)
+- [Configuring Race Skilltree Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltree-Unlockables)
+- [Configuring Race Level Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Level-Unlockables)
+- [Using the PwingRaces API (requires Java knowledge)](https://github.com/Pwing-Minecraft/PwingRaces-API/wiki)
 
 ## Codex Docs
-- PlaceholderAPI Placeholders
-- Item Syntax
-- Messages File
+- [PlaceholderAPI Placeholders](https://github.com/Pwing-Minecraft/PwingRaces/wiki/PlaceholderAPI-Placeholders)
+- [Item Syntax](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Item-Syntax)
+- [Messages File](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Messages-File)
 
 ### Need more help or interested in purchasing the plugin? Join us on Discord!
 [![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971?url=https%3A%2F%2Fvignette.wikia.nocookie.net%2Fpwing-races%2Fimages%2Fa%2Faa%2F521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png%2Frevision%2Flatest%2Fscale-to-width-down%2F544%3Fcb%3D20190512033316)](https://discord.gg/jn2GAjz)
