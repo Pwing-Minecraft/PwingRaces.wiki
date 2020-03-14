@@ -227,4 +227,4 @@ With this configuration, you should get a menu that looks somewhat like this:
 
 ![Swordsmanship Skilltree Info](https://i.imgur.com/5ATfBce.png)
 
-And for the most part, that should cover everything for the skilltrees. If you want to give these skilltrees a purpose, take a look at Configuring Race Skilltree Unlockables . Here you can learn how to make these skilltree elements give you certain permissions, access to abilities, triggers, and more!
+And for the most part, that should cover everything for the skilltrees. If you want to give these skilltrees a purpose, take a look at [Configuring Race Skilltree Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltree-Unlockables). Here you can learn how to make these skilltree elements give you certain permissions, access to abilities, triggers, and more!
