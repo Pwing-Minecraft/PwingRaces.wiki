@@ -1,4 +1,4 @@
-## Getting Started
+### Getting Started
 - [Setting Up](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Setting-Up-PwingRaces)
 - [Frequently Asked Questions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Frequently-Asked-Questions)
 - [Creating a New Race](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Creating-a-New-Race)
@@ -7,12 +7,12 @@
 - [Race Permissions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Permissions)
 - [Race Items](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Items)
 
-## Taking That Next Step
+### Taking That Next Step
 - [Race Triggers and Conditions](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Triggers-and-Conditions)
 - [Race Abilities](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Abilities) 
 - [Race Modules](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Utilizing-Race-Modules)
 
-## Becoming a Genius
+### Becoming a Genius
 - [Race Skilltrees](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltrees)
 - [Race Skilltree Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Skilltree-Unlockables)
 - [Race Level Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Level-Unlockables)
