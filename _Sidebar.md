@@ -18,7 +18,7 @@
 - [Race Level Unlockables](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Level-Unlockables)
 - [Using the PwingRaces API](https://github.com/Pwing-Minecraft/PwingRaces-API/wiki)
 
-## Codex Docs
+### Codex Docs
 - [PlaceholderAPI Placeholders](https://github.com/Pwing-Minecraft/PwingRaces/wiki/PlaceholderAPI-Placeholders)
 - [Item Syntax](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Item-Syntax)
 - [Messages File](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Messages-File)
