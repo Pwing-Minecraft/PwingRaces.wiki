@@ -9,7 +9,7 @@ In this section, you will be learning how to configure attributes for races. The
 | axes-damage | int | More specific version of melee-damage but for axes exclusively. | 0 |
 | health-regen | double	| Additional health to give the player upon regenerating, | 0 |
 
-# Basic Attributes
+## Basic Attributes
 The next part is actually adding this to your race. We will be picking up from the [Configuring Race Levels](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Levels) page just for consistency. Adding the attribute part is really simple, you just need to add a new section called attributes and add whatever you please.
 ```yml
 race:
