@@ -9,6 +9,7 @@ In this section, you will be learning how to configure attributes for races. The
 | axes-damage | int | More specific version of melee-damage but for axes exclusively. | 0 |
 | health-regen | double	| Additional health to give the player upon regenerating, | 0 |
 
+# Basic Attributes
 The next part is actually adding this to your race. We will be picking up from the [Configuring Race Levels](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Configuring-Race-Levels) page just for consistency. Adding the attribute part is really simple, you just need to add a new section called attributes and add whatever you please.
 ```yml
 race:
@@ -65,6 +66,18 @@ race:
         generic-attack-speed: 10
         max-mana: 250 # MagicSpells mana
 ```
+
+## Attributes with Operators
+There is also support for using PlaceholderAPI placeholders and operators in attributes as well. The valid operators are `+`, `-`, `*`, `/`, or `=`. Each one should be self explanatory as they are just basic math operators. Multiple operators for longer math equations need to be surrounded in `(` `)`.
+
+Example:
+```yml
+attributes:
+    generic-max-health: "+2" # Adds 2 health to the players current health
+    generic-attack-damage: "/2" # Divides the attack damage of the player by 2
+    max-mana: "=(100+%pwingraces_level%*10)" # Sets the max mana to 100 plus 10 times the current level
+```
+
 And just like that, attributes have been set up for you race. Pretty simple huh? You can even customize them to be higher or lower depending on what level or what skilltree element a player has purchased. Refer to the pages below for more information.
 
 ### How to Customize Attributes Even More:
