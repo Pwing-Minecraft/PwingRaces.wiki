@@ -95,7 +95,8 @@ The third part of this tutorial is conditions. Conditions are pretty much self e
 | block-relative | Condition for when a block is relative to a player. | block-relative <blockface> <block> (See: BlockFace) |
 | burn | Condition for when you're burning. | burn |
 | day | Condition than checks when it is day. | day |
-| fly | Trigger for when you're flying. | fly |
+| disguised | Condition for when you're disguised | disguised (mob) |
+| fly | Condition for when you're flying. | fly |
 | in-moonlight | Condition for when you're in the moonlight. | in-moonlight |
 | in-region | Condition for when you're in a WorldGuard region. | in-region <region name> |
 | in-sunlight | Condition for when you're in the sunlight. | in-sunlight |
