@@ -3,6 +3,7 @@
 | %pwingraces_race% | string | Get the player's race. |
 | %pwingraces_race_display_name% | string | Get the display name of the player's race. |
 | %pwingraces_level% | int | Get the player's race level. |
+| %pwingraces_maxexp% | int | Get the max exp for the player's current race level. |
 | %pwingraces_maxlevel% | int | Get the max level for the player's race. |
 | %pwingraces_exp% | int | Get the player's race experience. |
 | %pwingraces_exp_until_levelup% | int | Get the required experience needed for the player to level up. |
