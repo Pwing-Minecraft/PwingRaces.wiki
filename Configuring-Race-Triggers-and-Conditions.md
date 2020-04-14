@@ -97,6 +97,7 @@ The third part of this tutorial is conditions. Conditions are pretty much self e
 | day | Condition than checks when it is day. | day |
 | disguised | Condition for when you're disguised | disguised (mob) |
 | fly | Condition for when you're flying. | fly |
+| in-biome | Condition for when you're in a certain biome. | in-biome <biome> |
 | in-moonlight | Condition for when you're in the moonlight. | in-moonlight |
 | in-region | Condition for when you're in a WorldGuard region. | in-region <region name> |
 | in-sunlight | Condition for when you're in the sunlight. | in-sunlight |
