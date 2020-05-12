@@ -97,9 +97,9 @@ The third part of this tutorial is conditions. Conditions are pretty much self e
 | day | Condition than checks when it is day. | day |
 | disguised | Condition for when you're disguised | disguised (mob) |
 | fly | Condition for when you're flying. | fly |
-| health | Condition for health amount. | health <operator><health> |
+| health | Condition for health amount. | health \<operator\>\<health\> |
 | holding | Condition for when you're holding an item. | holding <[item](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Item-Syntax)> |
-| hunger | Condition for hunger amount. | hunger <operator><hunger> |
+| hunger | Condition for hunger amount. | hunger \<operator\>\<hunger\> |
 | in-biome | Condition for when you're in a certain biome. | in-biome <biome> |
 | in-moonlight | Condition for when you're in the moonlight. | in-moonlight |
 | in-region | Condition for when you're in a WorldGuard region. | in-region <region name> |
@@ -112,7 +112,7 @@ The third part of this tutorial is conditions. Conditions are pretty much self e
 | outside | Condition that checks when you're outside. | outside |
 | riding | Condition for when you're riding an entity. | riding <entity> |
 | sneak	| Condition for when you're sneaking. | sneak |
-| time | Condition for when the time in the player's world is set to something. | time <operator><time> |
+| time | Condition for when the time in the player's world is set to something. | time \<operator\>\<time\> |
 | ticks | Condition that checks if x amount of ticks have ran. | ticks <tick delay> |
 
 This may look like a lot to take in, but once you get started it should be a lot easier. Here are a few examples:
