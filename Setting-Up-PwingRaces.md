@@ -2,7 +2,6 @@
 
 ## Prerequisites 
 - Must have Spigot 1.12+ in order to load the plugin. Versions below are NOT supported.
-- Must be a buyer of the plugin. If you received the jar from any third party site or cannot prove you are a buyer of the plugin, you will not get any support and will be reported to Spigot. 
 - Must have a basic understanding of YML as the majority of customizing this plugin involves it in some way.
 
 ## Installation 
