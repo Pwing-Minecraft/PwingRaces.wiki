@@ -11,7 +11,7 @@ A: Nope. PwingRaces runs all on its own without any other plugins. However, it d
 No. PwingRaces is a Spigot plugin and in order for it to work, you MUST be using Spigot. However, in the future, Sponge and Nukkit support may become a thing :).
 
 ### I want to change the messages in the plugin to say "class" rather than "race". Can I do that?
-To an extent, yes. While you cannot change the name of the plugin or nature of the commands without doing external work, you are able to change all the visible wording. PwingRaces has a file dedicated to changing around the messages in the plugin. Take a look here for more information.
+To an extent, yes. While you cannot change the name of the plugin or nature of the commands without doing external work, you are able to change all the visible wording. PwingRaces has a file dedicated to changing around the messages in the plugin. Take a look [here](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Messages-File) for more information.
 
 ### I've searched this wiki and still need help? Is there any way I can contact the developer or a support team?
 If this is the case, please feel free to reach out to us on our Discord server. The link to join it is https://discord.gg/jn2GAjz.
