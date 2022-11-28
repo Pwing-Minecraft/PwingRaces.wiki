@@ -1,7 +1,7 @@
 **The installation for PwingRaces is as easy, however it is HIGHLY recommended that you read the Frequently Asked Questions before purchasing the plugin if you haven't already.**
 
 ## Prerequisites 
-- Must have Spigot 1.12+ in order to load the plugin. Versions below are NOT supported.
+- Must have Spigot 1.19+ in order to load the plugin. Versions below are NOT supported.
 - Must have a basic understanding of YML as the majority of customizing this plugin involves it in some way.
 
 ## Installation 
