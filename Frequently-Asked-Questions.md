@@ -1,8 +1,8 @@
 ### Where can I download PwingRaces?
 PwingRaces is a freemium plugin. Anyone is free to compile it, but support is only given to people who purchase the plugin on Spigot. If you are interested in purchasing, make sure you fully read this page and the [prerequisites](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Setting-Up-PwingRaces#Prerequisites) to make sure your server is compatible or supports this plugin. You can purchase the plugin [here on SpigotMC](https://www.spigotmc.org/resources/67808/).
 
-### Does this plugin support my 1.8 server?
-No, 1.8 support was dropped and 1.8 has been out for over 5 years, half the age of the game itself. However, Pwing Races does support 1.12+ and it is highly recommended you update your server. If you're still on 1.8, we recommend you move on from the stone age 😄 and join us in the future.
+### Does this plugin support my 1.8 / 1.12 server?
+No, both of these versions are old and negatively impact the level of quality we seek to offer with the PwingRaces plugin. As of now, only 1.19+ is supported. We recommend you move up to 1.19 as it's very stable and supports nearly all modern plugins.
 
 ### Do I need to install any dependencies or other plugins for PwingRaces to work?
 A: Nope. PwingRaces runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found. Take a look here for more information.
