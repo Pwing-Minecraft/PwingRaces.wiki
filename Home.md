@@ -2,7 +2,7 @@
 
 # Welcome to the Pwing Races Wiki!
 
-Here you will find all the information regarding the PwingRaces plugin. Here you'll be able to find information such as: how to create a new race, how to configure abilities, how to create your own skilltrees, and more!
+Here you'll be able to find information such as: how to create a new race, how to configure abilities, how to create your own skilltrees, and more!
 
 Below, you can view all the currently existing pages on this wiki:
 
