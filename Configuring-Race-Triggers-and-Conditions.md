@@ -44,6 +44,7 @@ Anything surrounded with **`<`** or **`>`** means that a value must be specified
 | race-leveldown | Trigger for when you level down. | race-leveldown (level) |
 | race-exp-gain | Trigger for when you gain experience. | race-exp-gain (exp) |
 | race-exp-lose | Trigger for when you lose experience. | race-exp-lose (exp) |
+| reclaim-race-items | Trigger for when you reclaim your race items. | reclaim-race-items |
 | reclaim-skillpoints | Trigger for when you reclaim your skillpoints. | reclaim-skillpoints |
 | sneak	| Trigger for when you sneak. | sneak |
 | stop-fly | Trigger for when you stop flying. | stop-fly |
