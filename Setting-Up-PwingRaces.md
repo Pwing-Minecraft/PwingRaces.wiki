@@ -10,6 +10,9 @@ This plugin needs no external dependencies or addons in order to run. Simply dro
 ## External Hooks 
 PwingRaces has support for various other plugins that allow for even more customization within the plugin. Below you can view a list of how PwingRaces hooks or interacts with these plugins.
 
+### [AuraSkills](https://www.spigotmc.org/resources/81069/):
+- Wisdom attribute support
+
 ### [LibsDisguises](https://www.spigotmc.org/resources/81/):
 - Race disguise trigger
 - Race undisguise trigger
@@ -34,13 +37,9 @@ PwingRaces has support for various other plugins that allow for even more custom
 - Race Level Requirement
 
 ### [WorldEdit](https://dev.bukkit.org/projects/worldedit):
-(supports WorldEdit v6 and v7)
-
 - Schematic Pasting Ability
 
 ### [WorldGuard](https://dev.bukkit.org/projects/worldguard):
-(supports WorldGuard v6 and v7)
-
 - Basic flag support for certain abilities
 
 ### [Vault](https://dev.bukkit.org/projects/vault):
