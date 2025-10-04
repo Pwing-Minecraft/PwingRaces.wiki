@@ -35,4 +35,4 @@ Below, you can view all the currently existing pages on this wiki:
 - [Messages File](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Messages-File)
 
 ### Need more help or interested in purchasing the plugin? Join us on Discord!
-[![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971?url=https%3A%2F%2Fvignette.wikia.nocookie.net%2Fpwing-races%2Fimages%2Fa%2Faa%2F521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png%2Frevision%2Flatest%2Fscale-to-width-down%2F544%3Fcb%3D20190512033316)](https://discord.gg/jn2GAjz)
+[![Discord Link](https://proxy.spigotmc.org/4d8761753b3b0904dd737e1ba214f068cf642971?url=https%3A%2F%2Fvignette.wikia.nocookie.net%2Fpwing-races%2Fimages%2Fa%2Faa%2F521a9d9f42e19626151d17f1b6a38bb4d6c9f1d6.png%2Frevision%2Flatest%2Fscale-to-width-down%2F544%3Fcb%3D20190512033316)](https://discord.gg/7MRPQmt)
