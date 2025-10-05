@@ -5,7 +5,7 @@ PwingRaces is a freemium plugin. Anyone is free to compile it, but support is on
 No, both of these versions are old and negatively impact the level of quality we seek to offer with the PwingRaces plugin. As of now, only 1.19+ is supported. We recommend you move up to 1.19 as it's very stable and supports nearly all modern plugins.
 
 ### Do I need to install any dependencies or other plugins for PwingRaces to work?
-A: Nope. PwingRaces runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found. Take a look here for more information.
+Nope. PwingRaces runs all on its own without any other plugins. However, it does hook into other plugins in some scenarios if they are found. Take a look here for more information.
 
 ### Does PwingRaces work on Nukkit or Sponge?
 No. PwingRaces is a Spigot plugin and in order for it to work, you MUST be using Spigot. However, in the future, Sponge and Nukkit support may become a thing :).
@@ -14,4 +14,4 @@ No. PwingRaces is a Spigot plugin and in order for it to work, you MUST be using
 To an extent, yes. While you cannot change the name of the plugin or nature of the commands without doing external work, you are able to change all the visible wording. PwingRaces has a file dedicated to changing around the messages in the plugin. Take a look [here](https://github.com/Pwing-Minecraft/PwingRaces/wiki/Messages-File) for more information.
 
 ### I've searched this wiki and still need help? Is there any way I can contact the developer or the support team?
-If this is the case, please feel free to reach out to us on our Discord server. The link to join it is https://discord.gg/jn2GAjz.
+If this is the case, please feel free to reach out to us on our Discord server. The link to join it is https://discord.com/invite/7MRPQmt.
